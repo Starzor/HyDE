@@ -7,4 +7,15 @@ Scripts/pkg_black.lst
 .zsh_history*
 .zcompdump*
 Configs/.config/uwsm/*
+./.*
+build
+
+# Local agent worktrees, never part of the tree
+.claude/
+
+
+# testing files
+*ignore_me*
+*ignore-me*
+*IGNORE_ME*
 out.txt
